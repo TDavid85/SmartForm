@@ -85,7 +85,10 @@ documenti **SmartForms** di ogni sito, creata automaticamente al primo salvatagg
    gulp bundle --ship          # copia anche smartform.js/.css in temp\deploy
    gulp package-solution --ship
    ```
+   Se il motore non è stato compilato, `gulp bundle` si ferma con l'errore *SmartForm engine not found*:
+   torna al passo 1 (con Node 22), poi ripeti questo passo (con Node 8).
 3. **Pubblica i file**: carica **tutto** il contenuto di `spfx\temp\deploy\` nella cartella del punto 1.
+   Controlla che ci siano anche `smartform.js` e `smartform.css`, oltre ai file della web part.
 4. **Installa l'app**: carica `spfx\sharepoint\solution\smartform.sppkg` nell'App Catalog e premi
    *Distribuisci*. Poi, nel sito: *Contenuto del sito → Aggiungi un'app → SmartForm*.
 5. **Crea la pagina del designer**: una pagina del sito con la web part **SmartForm - Designer**,
