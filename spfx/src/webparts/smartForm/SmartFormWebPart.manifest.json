@@ -1,0 +1,27 @@
+{
+  "$schema": "https://dev.office.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "8d2f6a4b-1c3e-4b5a-9f7d-0e6c2b1a3d94",
+  "alias": "SmartFormWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Other" },
+      "title": { "default": "SmartForm Form", "it-IT": "SmartForm - Form" },
+      "description": { "default": "Renders the published SmartForm form of a list (new / edit / display).", "it-IT": "Visualizza la form SmartForm pubblicata per una lista (nuovo / modifica / visualizza)." },
+      "officeFabricIconFontName": "FormLibrary",
+      "properties": { "view": "form", "listId": "", "formMode": "auto", "itemId": "", "storage": "library", "assetsUrl": "", "height": 820 }
+    },
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Other" },
+      "title": { "default": "SmartForm Designer", "it-IT": "SmartForm - Designer" },
+      "description": { "default": "Drag & drop form designer for SharePoint lists.", "it-IT": "Designer drag & drop delle form per le liste SharePoint." },
+      "officeFabricIconFontName": "Design",
+      "properties": { "view": "designer", "listId": "", "formMode": "auto", "itemId": "", "storage": "library", "assetsUrl": "", "height": 820 }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "smartform-app",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SmartForm - React 18 + KendoReact Free form designer/runtime for SharePoint Server SE",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@progress/kendo-licensing": "^1.13.1",
+    "@progress/kendo-react-buttons": "^18.1.0",
+    "@progress/kendo-react-common": "^18.1.0",
+    "@progress/kendo-react-dateinputs": "^18.1.0",
+    "@progress/kendo-react-dialogs": "^18.1.0",
+    "@progress/kendo-react-dropdowns": "^18.1.0",
+    "@progress/kendo-react-indicators": "^18.1.0",
+    "@progress/kendo-react-inputs": "^18.1.0",
+    "@progress/kendo-react-intl": "^18.1.0",
+    "@progress/kendo-react-labels": "^18.1.0",
+    "@progress/kendo-react-layout": "^18.1.0",
+    "@progress/kendo-react-notification": "^18.1.0",
+    "@progress/kendo-svg-icons": "^5.7.0",
+    "@progress/kendo-theme-default": "^14.11.1",
+    "cldr-core": "^49.0.0",
+    "cldr-dates-full": "^49.0.0",
+    "cldr-numbers-full": "^49.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sass-embedded": "^1.109.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

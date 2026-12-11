@@ -1,0 +1,9 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.4.1",
+    "libraryName": "smartform-spfx",
+    "libraryId": "3f6b2c1e-7d4a-4f0e-9b8c-5a1d2e3f4a50",
+    "environment": "onprem",
+    "framework": "none"
+  }
+}

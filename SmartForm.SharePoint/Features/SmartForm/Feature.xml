@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Feature xmlns="http://schemas.microsoft.com/sharepoint/"
+         Id="b7c3e2d1-4a5f-4e8b-9c6d-2f1a0e9d8c73"
+         Title="SmartForm - SharePoint Form Builder"
+         Description="Web-based form designer and runtime renderer for customized New, Edit and Display forms of SharePoint Server Subscription Edition / 2019 lists and libraries."
+         Version="1.0.0.0"
+         Scope="Site"
+         ImageUrl="SmartForm/images/logo32.png"
+         ReceiverAssembly="SmartForm.SharePoint, Version=1.0.0.0, Culture=neutral, PublicKeyToken=__SF_KEY_TOKEN__"
+         ReceiverClass="SmartForm.Features.FormBuilderFeatureReceiver">
+  <ElementManifests>
+    <ElementManifest Location="Elements.xml" />
+  </ElementManifests>
+  <ActivationDependencies>
+  </ActivationDependencies>
+</Feature>

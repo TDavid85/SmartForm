@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# app (Vite) build output
+app/dist/
+
+# SPFx build output
+spfx/lib/
+spfx/temp/
+spfx/dist/
+spfx/release/
+spfx/sharepoint/
+*.sppkg
+
+# farm solution build output
+bin/
+obj/
+dist/
+*.wsp
+*.user
+.vs/
+# engine copied into the WSP by tools/build-wsp.ps1
+SmartForm.SharePoint/Layouts/SmartForm/assets/app/
+
+# strong-name key: private, never commit (build-wsp.ps1 creates it)
+*.snk
+
+# misc
+*.log
+.DS_Store
+Thumbs.db

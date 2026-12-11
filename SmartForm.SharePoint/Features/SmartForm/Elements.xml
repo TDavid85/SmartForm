@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+
+  <!-- "Design Form" button in the LIST ribbon (Lists tab, Customize group) -->
+  <CustomAction
+        Id="SmartForm.DesignForm.List"
+        Location="CommandUI.Ribbon"
+        RegistrationId="600"
+        RegistrationType="List"
+        Rights="ManageLists,ManageWeb">
+    <CommandUIExtension>
+      <CommandUIDefinitions>
+        <CommandUIDefinition Location="Ribbon.List.CustomizeList.Controls._children">
+          <Button Id="SmartForm.DesignForm.List.Button"
+            Sequence="20"
+            Command="SmartForm.OpenDesigner"
+            LabelText="Design Form"
+            Image16by16="/_layouts/15/SmartForm/images/logo16.png"
+            Image32by32="/_layouts/15/SmartForm/images/logo32.png"
+            TemplateAlias="o2"
+            ToolTipTitle="Design Form"
+            ToolTipDescription="Open the SmartForm designer for this list." />
+        </CommandUIDefinition>
+      </CommandUIDefinitions>
+      <CommandUIHandlers>
+        <CommandUIHandler
+          Command="SmartForm.OpenDesigner"
+          CommandAction="~site/_layouts/15/SmartForm/designer.aspx?list={ListId}" />
+      </CommandUIHandlers>
+    </CommandUIExtension>
+  </CustomAction>
+
+  <!-- Same button for document libraries -->
+  <CustomAction
+        Id="SmartForm.DesignForm.Library"
+        Location="CommandUI.Ribbon"
+        RegistrationId="0x0101"
+        RegistrationType="ContentType"
+        Rights="ManageLists,ManageWeb">
+    <CommandUIExtension>
+      <CommandUIDefinitions>
+        <CommandUIDefinition Location="Ribbon.Library.CustomizeLibrary.Controls._children">
+          <Button Id="SmartForm.DesignForm.Library.Button"
+            Sequence="20"
+            Command="SmartForm.OpenDesignerLibrary"
+            LabelText="Design Form"
+            Image16by16="/_layouts/15/SmartForm/images/logo16.png"
+            Image32by32="/_layouts/15/SmartForm/images/logo32.png"
+            TemplateAlias="o2"
+            ToolTipTitle="Design Form"
+            ToolTipDescription="Open the SmartForm designer for this library." />
+        </CommandUIDefinition>
+      </CommandUIDefinitions>
+      <CommandUIHandlers>
+        <CommandUIHandler
+          Command="SmartForm.OpenDesignerLibrary"
+          CommandAction="~site/_layouts/15/SmartForm/designer.aspx?list={ListId}" />
+      </CommandUIHandlers>
+    </CommandUIExtension>
+  </CustomAction>
+
+  <!-- "Design Form" entry in the list settings menu (gear -> list settings) -->
+  <CustomAction
+        Id="SmartForm.DesignForm.ListMenu"
+        Title="SmartForm Designer"
+        Description="Customize New, Edit and Display forms with a drag and drop designer"
+        GroupId="ListSettingsMenu"
+        Location="Microsoft.SharePoint.ListSettings"
+        Sequence="560"
+        Rights="ManageLists">
+    <UrlAction Url="~site/_layouts/15/SmartForm/designer.aspx?list={ListId}" />
+  </CustomAction>
+
+</Elements>

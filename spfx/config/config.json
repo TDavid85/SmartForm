@@ -1,0 +1,18 @@
+{
+  "$schema": "https://dev.office.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "smartform-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/smartForm/SmartFormWebPart.js",
+          "manifest": "./src/webparts/smartForm/SmartFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SmartFormWebPartStrings": "lib/webparts/smartForm/loc/{locale}.js"
+  }
+}
