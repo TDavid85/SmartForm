@@ -154,6 +154,10 @@ Disinstallazione: disattiva la feature (ripristina le form delle liste), poi `.\
 - **Componenti KendoReact.** Sono usati solo componenti della versione Free. Form, Upload, Editor,
   TimePicker e Drag & Drop (Premium) sono sostituiti da implementazioni proprie.
 
+## Sviluppi futuri
+
+Vedi [ROADMAP.md](ROADMAP.md).
+
 ## Crediti
 
 Alcune idee del designer (verifica prima della pubblicazione, pulizia automatica delle regole) sono
